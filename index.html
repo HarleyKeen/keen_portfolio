@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEEN // Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="noise"></div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-bracket">[</span>
+            K<span class="neon-red">EEN</span>
+            <span class="logo-bracket">]</span>
+            <span class="logo-blink">_</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home"     class="nav-item active"><span class="nav-num">01.</span>HOME</a></li>
+            <li><a href="#about"    class="nav-item"><span class="nav-num">02.</span>ABOUT</a></li>
+            <li><a href="#services" class="nav-item"><span class="nav-num">03.</span>SERVICES</a></li>
+            <li><a href="#projects" class="nav-item"><span class="nav-num">04.</span>PROJECTS</a></li>
+            <li><a href="#skills"   class="nav-item"><span class="nav-num">05.</span>SKILLS</a></li>
+            <li><a href="#timeline" class="nav-item"><span class="nav-num">06.</span>TIMELINE</a></li>
+            <li><a href="#contact"  class="nav-item"><span class="nav-num">07.</span>CONTACT</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="home" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="status-bar">
+                    <span class="status-dot"></span>
+                    <span class="share-tech">SYSTEM ONLINE // READY</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="glitch-text" data-text="HELLO,">HELLO,</span><br>
+                    <span class="glitch-text" data-text="I'M KEEN">I'M <span class="neon-red">KEEN</span></span>
+                </h1>
+                <div class="typing-wrapper">
+                    <span class="share-tech typing-prefix">&gt; </span>
+                    <span class="typing-text share-tech" id="typingText"></span>
+                    <span class="type-cursor">|</span>
+                </div>
+                <p class="hero-desc">
+                    Web developer building modern, responsive, and efficient digital experiences — from clean code to stunning 3D worlds.
+                </p>
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <div class="stat-num" data-target="0">0</div>
+                        <div class="stat-label">Projects Done</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <div class="stat-num" data-target="0">0</div>
+                        <div class="stat-label">Years XP</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-box">
+                        <div class="stat-num" data-target="4">0</div>
+                        <div class="stat-label">Skills</div>
+                    </div>
+                </div>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">
+                        <span class="btn-glitch">HIRE ME</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        <span>DOWNLOAD CV</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hex-container">
+                    <div class="hex-ring r1"></div>
+                    <div class="hex-ring r2"></div>
+                    <div class="hex-ring r3"></div>
+                    <div class="avatar-circle">
+                        <div class="avatar-inner">
+                            <span class="avatar-icon">⚡</span>
+                        </div>
+                    </div>
+                    <div class="orbit-dot d1"></div>
+                    <div class="orbit-dot d2"></div>
+                    <div class="orbit-dot d3"></div>
+                </div>
+                <div class="floating-card c1">
+                    <span class="card-icon">💻</span>
+                    <span class="share-tech">Clean Code</span>
+                </div>
+                <div class="floating-card c2">
+                    <span class="card-icon">📱</span>
+                    <span class="share-tech">Responsive</span>
+                </div>
+                <div class="floating-card c3">
+                    <span class="card-icon">🎨</span>
+                    <span class="share-tech">3D Design</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="share-tech">SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-header">
+            <span class="section-tag share-tech">// ABOUT_ME</span>
+            <h2 class="section-title">Who <span class="neon-red">Am I</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Hi, I'm <strong class="neon-red">Keen</strong> — a web developer who builds optimized, visually striking digital platforms. I care deeply about the intersection of clean code and beautiful design.</p>
+                <p>From pixel-perfect frontends to immersive 3D Blender renders, I craft experiences that not only function flawlessly but leave a lasting impression.</p>
+            </div>
+            <div class="about-cards">
+                <div class="info-card">
+                    <div class="info-card-label share-tech">LOCATION</div>
+                    <div class="info-card-value">📍 Montalban, Rizal</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-label share-tech">CONTACT</div>
+                    <div class="info-card-value">📞 +63 935 638 453</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-label share-tech">STATUS</div>
+                    <div class="info-card-value available"><span class="status-dot"></span> Available for Work</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-label share-tech">FOCUS</div>
+                    <div class="info-card-value">🎯 UI + 3D Design</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="section-header">
+            <span class="section-tag share-tech">// SERVICES</span>
+            <h2 class="section-title">What I <span class="neon-red">Build</span></h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-index="01">
+                <div class="service-num share-tech">01</div>
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Crafting responsive, high-performance websites with modern frameworks and pristine, maintainable code.</p>
+                <div class="service-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+            </div>
+            <div class="service-card" data-index="02">
+                <div class="service-num share-tech">02</div>
+                <div class="service-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Designing high-fidelity interfaces with an eye for usability, beauty, and seamless digital journeys.</p>
+                <div class="service-tags">
+                    <span>Figma</span><span>Prototyping</span><span>Wireframes</span>
+                </div>
+            </div>
+            <div class="service-card" data-index="03">
+                <div class="service-num share-tech">03</div>
+                <div class="service-icon">🧊</div>
+                <h3>3D Blender Design</h3>
+                <p>Creating stunning 3D models, renders, and animated assets with Blender for web and multimedia use.</p>
+                <div class="service-tags">
+                    <span>Modeling</span><span>Rendering</span><span>Animation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-header">
+            <span class="section-tag share-tech">// PROJECTS</span>
+            <h2 class="section-title">My <span class="neon-red">Work</span></h2>
+        </div>
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="web">WEB</button>
+            <button class="filter-btn" data-filter="design">DESIGN</button>
+            <button class="filter-btn" data-filter="3d">3D</button>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card" data-category="web">
+                <div class="project-img">
+                    <div class="project-placeholder web-p">
+                        <span>🌐</span>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="#" class="project-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-cat share-tech">WEB DEV</span>
+                    <h3>Portfolio Website</h3>
+                    <p>Personal portfolio built with HTML, CSS & JavaScript showcasing projects and skills.</p>
+                </div>
+            </div>
+            <div class="project-card" data-category="design">
+                <div class="project-img">
+                    <div class="project-placeholder design-p">
+                        <span>🎨</span>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="#" class="project-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-cat share-tech">UI/UX</span>
+                    <h3>App UI Concept</h3>
+                    <p>A high-fidelity mobile app interface designed with modern UX principles and clean aesthetics.</p>
+                </div>
+            </div>
+            <div class="project-card" data-category="3d">
+                <div class="project-img">
+                   <image src="lowpolycar.png" alt="3D Project" style="width:100%; height:100%; object-fit:cover;">
+                    <div class="project-overlay">
+                        <a href="#" class="project-link">VIEW PROJECT →</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-cat share-tech">3D / BLENDER</span>
+                    <h3>3D Scene Render</h3>
+                    <p>A cinematic 3D environment render created entirely in Blender with custom lighting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-header">
+            <span class="section-tag share-tech">// SKILLS</span>
+            <h2 class="section-title">My <span class="neon-red">Arsenal</span></h2>
+        </div>
+        <div class="skills-container">
+            <div class="skill-bars">
+                <div class="skill-row">
+                    <div class="skill-meta">
+                        <span class="skill-name">HTML5</span>
+                        <span class="skill-pct share-tech">55%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="55"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-meta">
+                        <span class="skill-name">CSS3</span>
+                        <span class="skill-pct share-tech">80%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-meta">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-pct share-tech">50%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="50"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-meta">
+                        <span class="skill-name">Blender 3D</span>
+                        <span class="skill-pct share-tech">85%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-row">
+                    <div class="skill-meta">
+                        <span class="skill-name">UI/UX Design</span>
+                        <span class="skill-pct share-tech">75%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-width="75"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-tags-panel">
+                <div class="skill-tag-grid">
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">⚡</span>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">🎨</span>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">🧠</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">🧊</span>
+                        <span>Blender</span>
+                    </div>
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">🎯</span>
+                        <span>Figma</span>
+                    </div>
+                    <div class="skill-tag-item">
+                        <span class="tag-icon">📐</span>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline">
+        <div class="section-header">
+            <span class="section-tag share-tech">// TIMELINE</span>
+            <h2 class="section-title">My <span class="neon-red">Journey</span></h2>
+        </div>
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year share-tech">2023</div>
+                    <h3>Started Web Development</h3>
+                    <p>Began learning HTML and CSS, building my first static websites and falling in love with frontend development.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year share-tech">2025</div>
+                    <h3>Discovered JavaScript</h3>
+                    <p>Dived deep into JavaScript, adding interactivity to projects and exploring the DOM and modern ES6+ features.</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year share-tech">2026</div>
+                    <h3>Entered 3D Design</h3>
+                    <p>Picked up Blender and started creating 3D models and renders, combining design and technical skill.</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-year share-tech">2026</div>
+                    <h3>Building Full Portfolio</h3>
+                    <p>Combining all skills — web dev, UI/UX, and 3D — to create complete digital experiences and take on real-world projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-header">
+            <span class="section-tag share-tech">// CONTACT</span>
+            <h2 class="section-title">Get In <span class="neon-red">Touch</span></h2>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <p class="share-tech">Ready to collaborate? Let's build something incredible together.</p>
+                <div class="contact-link-row">
+                    <span class="contact-icon">📍</span>
+                    <span>Montalban, Rizal</span>
+                </div>
+                <div class="contact-link-row">
+                    <span class="contact-icon">📞</span>
+                    <span>+63 935 638 453</span>
+                </div>
+               
+
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="share-tech">YOUR NAME</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="share-tech">YOUR EMAIL</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="share-tech">MESSAGE</label>
+                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">
+                    <span>SEND MESSAGE</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+                <div class="form-success" id="formSuccess">
+                    <span>✅</span> Message sent! I'll get back to you soon.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <div class="footer-content">
+            <span class="logo share-tech">[KEEN]_</span>
+            <span class="share-tech footer-copy">© 2026 — Built with passion & code</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
