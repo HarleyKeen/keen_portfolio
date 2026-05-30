@@ -915,3 +915,186 @@ section {
     .hamburger            { display: flex; }
     .nav-links.open       { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: rgba(6,6,8,0.98); padding: 1rem 8%; gap: 0.5rem; border-bottom: 1px solid var(--border); }
 }
+
+/* ─── STUDENT PROFILE TAG ───────────────────────────────── */
+.student-profile-tag {
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    border-left: 2px solid var(--red);
+    padding-left: 10px;
+}
+
+/* ─── SOCIAL BUTTONS ────────────────────────────────────── */
+.social-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+}
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--white);
+    transition: all 0.25s ease;
+    cursor: none;
+}
+.social-btn:hover {
+    border-color: var(--red);
+    background: var(--red-dim);
+    color: var(--red);
+    box-shadow: 0 0 12px var(--red-glow);
+    transform: translateY(-2px);
+}
+.social-fb:hover {
+    border-color: #1877f2;
+    background: rgba(24,119,242,0.1);
+    color: #1877f2;
+    box-shadow: 0 0 12px rgba(24,119,242,0.3);
+}
+
+/* ─── INFO LINK ─────────────────────────────────────────── */
+.info-link {
+    color: var(--red);
+    text-decoration: none;
+    font-size: 0.88rem;
+}
+.info-link:hover { text-decoration: underline; }
+
+/* ─── CAREER BOX ────────────────────────────────────────── */
+.career-box {
+    margin: 2rem 0;
+    border-left: 2px solid var(--red);
+    padding-left: 1.25rem;
+    background: var(--red-dim);
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.25rem 1.25rem 1.5rem;
+}
+.career-label {
+    color: var(--red);
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.6rem;
+    display: block;
+}
+.career-box p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* ─── NON-TECH SKILLS ───────────────────────────────────── */
+.non-tech-skills { margin-top: 1.5rem; }
+.non-tech-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.non-tech-tag {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.82rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-family: var(--font-mono);
+    transition: all 0.2s ease;
+}
+.non-tech-tag:hover {
+    border-color: var(--red);
+    color: var(--red);
+}
+
+/* ─── PROJECT TECH TAGS ─────────────────────────────────── */
+.project-tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.75rem;
+}
+.project-tech-tags span {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    padding: 3px 9px;
+    border-radius: 3px;
+    background: var(--red-dim);
+    color: var(--red);
+    border: 1px solid rgba(255,34,51,0.2);
+}
+.projects-note {
+    color: var(--muted);
+    font-size: 0.72rem;
+    margin-top: 1.5rem;
+    letter-spacing: 1px;
+    opacity: 0.5;
+}
+
+/* ─── REFLECTION ────────────────────────────────────────── */
+.reflection-wrapper { max-width: 860px; }
+.reflection-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 3rem;
+    position: relative;
+    border-left: 3px solid var(--red);
+}
+.reflection-quote {
+    font-family: var(--font-head);
+    font-size: 5rem;
+    color: var(--red);
+    opacity: 0.15;
+    position: absolute;
+    top: 1rem;
+    left: 2rem;
+    line-height: 1;
+}
+.reflection-body p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.95;
+    margin-bottom: 1.2rem;
+    font-weight: 400;
+}
+.reflection-body p:last-child { margin-bottom: 0; }
+.reflection-sig {
+    margin-top: 2rem;
+    color: var(--red);
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+}
+
+/* ─── FOOTER SOCIALS ────────────────────────────────────── */
+.footer-socials {
+    display: flex;
+    gap: 1.5rem;
+}
+.footer-social-link {
+    color: var(--muted);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+.footer-social-link:hover { color: var(--red); }
+
+/* ─── CONTACT LINK ANCHOR ───────────────────────────────── */
+.contact-link-row a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.contact-link-row a:hover { color: var(--red); }
