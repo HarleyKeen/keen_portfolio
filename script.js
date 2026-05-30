@@ -155,22 +155,35 @@ filterBtns.forEach(btn => {
     });
 });
 
-// ─── CONTACT FORM ────────────────────────────────────────
+// ─── CONTACT FORM (Formspree) ─────────────────────────────
 const form        = document.getElementById('contactForm');
 const formSuccess = document.getElementById('formSuccess');
 
-form.addEventListener('submit', e => {
+form.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
-    btn.textContent = 'SENDING...';
-    btn.disabled    = true;
-    setTimeout(() => {
-        formSuccess.classList.add('show');
-        form.reset();
-        btn.innerHTML = '<span>SEND MESSAGE</span><span class="btn-arrow">→</span>';
-        btn.disabled  = false;
-        setTimeout(() => formSuccess.classList.remove('show'), 4000);
-    }, 1200);
+    btn.innerHTML = '<span>SENDING...</span>';
+    btn.disabled  = true;
+
+    const data = new FormData(form);
+    try {
+        const res = await fetch(form.action, {
+            method: 'POST',
+            body: data,
+            headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+            formSuccess.classList.add('show');
+            form.reset();
+            setTimeout(() => formSuccess.classList.remove('show'), 5000);
+        } else {
+            alert('Oops! Something went wrong. Please try again.');
+        }
+    } catch {
+        alert('Network error. Please check your connection.');
+    }
+    btn.innerHTML = '<span>SEND MESSAGE</span><span class="btn-arrow">→</span>';
+    btn.disabled  = false;
 });
 
 // ─── FLOATING CARD HOVER GLOW ────────────────────────────
